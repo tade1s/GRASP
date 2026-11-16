@@ -1,0 +1,24 @@
+# Tested with Python 3.10 and a CUDA 12.8 Toolkit (nvcc) plus a C++ compiler.
+# scripts/install_requirements.py installs these dependencies in build order.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# GPU runtime and OpenMMLab
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+mmcv==2.1.0
+mmengine==0.10.7
+mmdet==3.3.0
+
+# Dataset construction
+numpy==1.26.4
+opencv-python==4.11.0.86
+cvxpy==1.6.5
+clarabel==0.11.1
+
+# Build tools and optional verification
+ninja
+psutil
+packaging
+setuptools
+wheel
+pytest
