@@ -1,6 +1,7 @@
 /code/
 /output/
 /data/
+/datasets/
 /checkpoints/
 __pycache__/
 *.py[cod]
