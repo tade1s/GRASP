@@ -112,3 +112,19 @@ the matching prebuilt dataset in workflow B.
 ## Acknowledgements
 
 GRASP is developed on the OD3 experimental codebase.
+
+
+##  Citation
+
+If you find our work useful, please cite it:
+
+```bibtex
+@misc{gan2026roomsupervisiontrainingfreedataset,
+      title={Room for Supervision: Training-Free Dataset Distillation for Object Detection}, 
+      author={Ziang Gan and Qi Zhu and Libao Zhang},
+      year={2026},
+      eprint={2611.20680},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.20680}, 
+}
